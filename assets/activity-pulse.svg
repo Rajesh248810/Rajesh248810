@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-label="Animated GitHub Developer Activity Sparkline">
+  <defs>
+    <linearGradient id="bgAct" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
+    </linearGradient>
+    <style>
+      .title { font-family: 'Segoe UI', sans-serif; font-size: 14px; font-weight: 700; fill: #f1f5f9; }
+      .meta { font-family: 'Segoe UI', ui-monospace, Consolas, monospace; font-size: 11.5px; fill: #94a3b8; }
+      .val { font-family: 'Segoe UI', sans-serif; font-size: 18px; font-weight: 800; fill: #38bdf8; }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 1100; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { r: 4.5; opacity: 0.9; }
+        50% { r: 7; opacity: 0.45; }
+      }
+      .spark { stroke-dasharray: 1100; animation: drawLine 3.2s ease-out forwards; }
+      .pulse { animation: dotPulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="182" rx="14" fill="url(#bgAct)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Developer Velocity &amp; Build Highlights</text>
+  <text x="872" y="34" text-anchor="end" class="meta">GitHub @Rajesh248810</text>
+
+  <!-- Subtle horizontal guide lines -->
+  <line x1="28" y1="68" x2="872" y2="68" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="28" y1="104" x2="872" y2="104" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="28" y1="140" x2="872" y2="140" stroke="#1e293b" stroke-dasharray="4 4"/>
+
+  <!-- Area & animated sparkline -->
+  <path d="M 28 134 C 95 128, 130 92, 195 102 C 260 112, 300 72, 370 84 C 435 96, 480 58, 550 68 C 620 78, 665 48, 740 58 C 795 66, 830 46, 872 44 L 872 146 L 28 146 Z" fill="url(#areaGrad)"/>
+  <path class="spark" d="M 28 134 C 95 128, 130 92, 195 102 C 260 112, 300 72, 370 84 C 435 96, 480 58, 550 68 C 620 78, 665 48, 740 58 C 795 66, 830 46, 872 44" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Highlight nodes -->
+  <circle cx="195" cy="102" r="4" fill="#38bdf8"/>
+  <circle cx="370" cy="84" r="4" fill="#60a5fa"/>
+  <circle cx="550" cy="68" r="4" fill="#818cf8"/>
+  <circle cx="740" cy="58" r="4" fill="#34d399"/>
+  <circle class="pulse" cx="872" cy="44" r="5" fill="#34d399"/>
+  <circle cx="872" cy="44" r="3.5" fill="#f8fafc"/>
+
+  <!-- Bottom stats strip -->
+  <text x="28" y="169" class="meta">34+ Public Repositories  •  Primary Stack: TypeScript · Python · JavaScript  •  Focus: Full-Stack AI, Voice Agents &amp; Automation</text>
+</svg>
