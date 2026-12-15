@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Animated developer focus ticker">
+  <defs>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#172033"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <style>
+      .txt { font-family: 'Segoe UI', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 16px; font-weight: 600; }
+      @keyframes slide1 { 0%, 20% { opacity: 1; transform: translateY(0); } 25%, 95% { opacity: 0; transform: translateY(-10px); } 100% { opacity: 1; transform: translateY(0); } }
+      @keyframes slide2 { 0%, 22% { opacity: 0; transform: translateY(10px); } 25%, 45% { opacity: 1; transform: translateY(0); } 50%, 100% { opacity: 0; transform: translateY(-10px); } }
+      @keyframes slide3 { 0%, 47% { opacity: 0; transform: translateY(10px); } 50%, 70% { opacity: 1; transform: translateY(0); } 75%, 100% { opacity: 0; transform: translateY(-10px); } }
+      @keyframes slide4 { 0%, 72% { opacity: 0; transform: translateY(10px); } 75%, 95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-10px); } }
+      .s1 { animation: slide1 12s ease-in-out infinite; }
+      .s2 { animation: slide2 12s ease-in-out infinite; }
+      .s3 { animation: slide3 12s ease-in-out infinite; }
+      .s4 { animation: slide4 12s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="60" y="5" width="780" height="44" rx="22" fill="url(#pillGrad)" stroke="#334155" stroke-width="1.2"/>
+  <text x="450" y="33" text-anchor="middle" fill="#38bdf8" class="txt s1">Building Full-Stack AI Products with React 19, TypeScript &amp; Django</text>
+  <text x="450" y="33" text-anchor="middle" fill="#34d399" class="txt s2">Engineering Real-Time Voice Agents &amp; Computer Vision Systems (YOLOv8)</text>
+  <text x="450" y="33" text-anchor="middle" fill="#a78bfa" class="txt s3">Designing High-Speed FastAPI Microservices, Gateways &amp; Automation</text>
+  <text x="450" y="33" text-anchor="middle" fill="#f472b6" class="txt s4">Shipping Production Apps • Infosys Springboard • edu2job.online</text>
+</svg>
