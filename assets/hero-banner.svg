@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Gyanaranjan Sahoo - Full-Stack and AI Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#34d399;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#34d399;#38bdf8;#818cf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#34d399">
+        <animate attributeName="stop-color" values="#34d399;#38bdf8;#818cf8;#34d399" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="256" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'Segoe UI', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes floatSlow {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(18px, -12px); }
+      }
+      @keyframes floatReverse {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-20px, 14px); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scanline {
+        0% { transform: translateY(-260px); }
+        100% { transform: translateY(260px); }
+      }
+      @keyframes orbitSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .orb-a { animation: floatSlow 9s ease-in-out infinite; }
+      .orb-b { animation: floatReverse 11s ease-in-out infinite; }
+      .border-glow { animation: pulseGlow 4s ease-in-out infinite; }
+      .cursor { animation: blinkCursor 1s steps(1, end) infinite; }
+      .scan { animation: scanline 6s linear infinite; }
+      .orbit { transform-origin: 760px 130px; animation: orbitSpin 18s linear infinite; }
+      .orbit-rev { transform-origin: 760px 130px; animation: orbitSpin 26s linear infinite reverse; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="260" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#grid)" opacity="0.65"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle class="orb-a" cx="150" cy="60" r="170" fill="url(#orb1)"/>
+    <circle class="orb-b" cx="760" cy="200" r="190" fill="url(#orb2)"/>
+
+    <!-- Subtle moving scan beam -->
+    <rect class="scan" x="0" y="0" width="900" height="36" fill="url(#accentGrad)" opacity="0.04"/>
+
+    <!-- Animated orbital node emblem on the right -->
+    <g opacity="0.9">
+      <circle cx="760" cy="130" r="78" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <circle cx="760" cy="130" r="52" fill="none" stroke="#334155" stroke-width="1.2"/>
+      <g class="orbit">
+        <circle cx="760" cy="52" r="5.5" fill="#38bdf8"/>
+        <circle cx="838" cy="130" r="4" fill="#34d399"/>
+      </g>
+      <g class="orbit-rev">
+        <circle cx="760" cy="78" r="4.5" fill="#818cf8"/>
+        <circle cx="708" cy="130" r="3.5" fill="#f472b6"/>
+      </g>
+      <circle cx="760" cy="130" r="24" fill="#0f172a" stroke="url(#accentGrad)" stroke-width="2"/>
+      <text x="760" y="135" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="700" class="mono">&lt;/&gt;</text>
+    </g>
+
+    <!-- Terminal prompt pill -->
+    <rect x="44" y="34" width="340" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <circle cx="62" cy="48" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="76" y="52" fill="#94a3b8" font-size="12" class="mono">~/rajesh248810 $ whoami --role=dev</text>
+    <rect x="358" y="41" width="7" height="14" rx="1" fill="#38bdf8" class="cursor"/>
+
+    <!-- Main name -->
+    <text x="44" y="110" fill="#f8fafc" font-size="38" font-weight="800" class="sans" letter-spacing="-0.5">
+      Gyanaranjan Sahoo
+    </text>
+
+    <!-- Subtitle -->
+    <text x="44" y="144" fill="url(#accentGrad)" font-size="17" font-weight="600" class="sans">
+      Full-Stack Engineer  •  AI &amp; Voice Agent Builder  •  Automation Architect
+    </text>
+    <text x="44" y="172" fill="#94a3b8" font-size="13.5" class="sans">
+      Infosys Springboard  •  Creator of Edu2Job (edu2job.online)  •  Python · TypeScript · React · Django · FastAPI
+    </text>
+
+    <!-- Bottom pill badges -->
+    <g transform="translate(44, 198)">
+      <rect x="0" y="0" width="136" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="68" y="19" text-anchor="middle" fill="#e0f2fe" font-size="12" font-weight="600" class="mono">React 19 + TS</text>
+
+      <rect x="148" y="0" width="152" height="30" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.45"/>
+      <text x="224" y="19" text-anchor="middle" fill="#e0e7ff" font-size="12" font-weight="600" class="mono">Django &amp; FastAPI</text>
+
+      <rect x="312" y="0" width="144" height="30" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+      <text x="384" y="19" text-anchor="middle" fill="#d1fae5" font-size="12" font-weight="600" class="mono">AI · CV · Voice</text>
+
+      <rect x="468" y="0" width="136" height="30" rx="8" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.45"/>
+      <text x="536" y="19" text-anchor="middle" fill="#fce7f3" font-size="12" font-weight="600" class="mono">Docker &amp; Cloud</text>
+    </g>
+  </g>
+
+  <!-- Animated outer border -->
+  <rect class="border-glow" x="2" y="2" width="896" height="256" rx="18" fill="none" stroke="url(#accentGrad)" stroke-width="2"/>
+</svg>
