@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" role="img" aria-label="Animated skill proficiency and stack overview">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <style>
+      .h { font-family: 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #f1f5f9; }
+      .lbl { font-family: 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; fill: #cbd5e1; }
+      .sub { font-family: 'Segoe UI', ui-monospace, Consolas, monospace; font-size: 11.5px; fill: #94a3b8; }
+      @keyframes grow92 { 0% { width: 0px; } 100% { width: 350px; } }
+      @keyframes grow90 { 0% { width: 0px; } 100% { width: 342px; } }
+      @keyframes grow86 { 0% { width: 0px; } 100% { width: 326px; } }
+      @keyframes grow84 { 0% { width: 0px; } 100% { width: 318px; } }
+      @keyframes shimmer { 0%, 100% { opacity: 0.9; } 50% { opacity: 1; } }
+      .b1 { animation: grow92 1.8s ease-out forwards, shimmer 3s ease-in-out infinite; }
+      .b2 { animation: grow90 2.0s ease-out forwards, shimmer 3.2s ease-in-out infinite; }
+      .b3 { animation: grow86 2.2s ease-out forwards, shimmer 3.4s ease-in-out infinite; }
+      .b4 { animation: grow84 2.4s ease-out forwards, shimmer 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="222" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="28" cy="28" r="5" fill="#ef4444"/>
+  <circle cx="46" cy="28" r="5" fill="#eab308"/>
+  <circle cx="64" cy="28" r="5" fill="#22c55e"/>
+  <text x="86" y="33" class="h">Core Engineering Stack &amp; Focus Areas</text>
+  <text x="870" y="33" text-anchor="end" class="sub">active across 34+ public repositories</text>
+  <line x1="20" y1="48" x2="880" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left Column: Backend & AI -->
+  <text x="28" y="76" class="lbl">Backend &amp; APIs  (Python · Django DRF · FastAPI · Node)</text>
+  <rect x="28" y="86" width="380" height="10" rx="5" fill="#1e293b"/>
+  <rect class="b1" x="28" y="86" width="350" height="10" rx="5" fill="url(#bar1)"/>
+  <text x="418" y="95" class="sub">92%</text>
+
+  <text x="28" y="130" class="lbl">AI, ML &amp; Voice  (Gemini AI · PyTorch · YOLOv8 · OpenCV)</text>
+  <rect x="28" y="140" width="380" height="10" rx="5" fill="#1e293b"/>
+  <rect class="b3" x="28" y="140" width="326" height="10" rx="5" fill="url(#bar3)"/>
+  <text x="418" y="149" class="sub">86%</text>
+
+  <!-- Right Column: Frontend & DevOps -->
+  <text x="472" y="76" class="lbl">Frontend UI  (React 19 · TypeScript · Vite · Tailwind · MUI)</text>
+  <rect x="472" y="86" width="380" height="10" rx="5" fill="#1e293b"/>
+  <rect class="b2" x="472" y="86" width="342" height="10" rx="5" fill="url(#bar2)"/>
+  <text x="862" y="95" class="sub">90%</text>
+
+  <text x="472" y="130" class="lbl">Databases &amp; DevOps  (PostgreSQL · MongoDB · Docker · Linux)</text>
+  <rect x="472" y="140" width="380" height="10" rx="5" fill="#1e293b"/>
+  <rect class="b4" x="472" y="140" width="318" height="10" rx="5" fill="url(#bar4)"/>
+  <text x="862" y="149" class="sub">84%</text>
+
+  <!-- Footer highlight -->
+  <rect x="28" y="172" width="844" height="34" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <text x="44" y="193" class="sub" fill="#94a3b8">
+    Recent builds: Edu2Job (ML Career Platform) · Voice Support Agent (FastAPI) · Assistive Mobility (YOLOv8) · Recharge &amp; Payment Gateways
+  </text>
+</svg>
