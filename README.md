@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/cyber-hero.gif" alt="Gyanaranjan Sahoo - Cyberpunk 3D Hologram Hero" width="100%" />
+  <img src="./assets/cyber-hero.gif" alt="Gyanaranjan Sahoo - AI/ML & Full-Stack Hologram Hero" width="100%" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=820&height=44&lines=Full-Stack+Engineer+%E2%80%A2+React+19+%2B+TypeScript+%2B+Django;AI+%26+Voice+Agent+Builder+%E2%80%A2+Gemini+AI+%2B+YOLOv8+%2B+FastAPI;Creator+of+Edu2Job+(edu2job.online)+%E2%80%A2+Infosys+Springboard;Shipping+Production+Apps%2C+Gateways+%26+Automation+Systems" alt="Animated Developer Typing Banner" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=840&height=44&lines=AI%2C+ML+%26+Voice+Agent+Architect+%E2%80%A2+Gemini+%2B+PyTorch+%2B+YOLOv8;Full-Stack+Engineer+%E2%80%A2+Python+%2B+FastAPI+%2B+Django+%2B+React+19;Creator+of+Edu2Job+(edu2job.online)+%E2%80%A2+Infosys+Springboard;Building+Intelligent+Systems%2C+CV+Tools+%26+Automation+Engines" alt="Animated Developer Typing Banner" width="100%" />
 </div>
 
 <p align="center">
@@ -33,26 +33,20 @@
   <img src="./assets/neon-divider.gif" alt="Neon Divider" width="100%" />
 </div>
 
-### 🧠 Neural Engine & Engineering Stack
+### 🧠 AI / ML Neural Core & Animated Neon Skill Matrix
 
 <div align="center">
-  <img src="./assets/neural-core.gif" alt="Animated Neural Network and Skill Telemetry" width="100%" />
+  <img src="./assets/neural-core.gif" alt="Animated Neural Network and AI-First Skill Telemetry" width="100%" />
+  <br />
+  <img src="./assets/neon-skills-dock.gif" alt="Animated Neon Skill Icons Matrix" width="100%" />
 </div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,tailwind,mui,html,css" alt="Languages and Frontend" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,postgres,mongodb,mysql" alt="Backend and Databases" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,docker,git,github,linux,powershell,vscode" alt="AI, Vision and DevOps" />
-</p>
-
-| Domain | Technologies & Libraries |
-| :--- | :--- |
-| **Frontend & Motion** | `React 19` · `TypeScript` · `JavaScript` · `Vite` · `Tailwind CSS` · `Material UI (MUI)` · `Framer Motion` · `Recharts` |
-| **Backend & Gateways** | `Python` · `Django` · `Django REST Framework` · `FastAPI` · `Flask` · `Node.js` · `Express` · `JWT / OAuth2` · `Razorpay` |
-| **AI, Vision & Voice** | `Google Gemini API` · `Scikit-learn` · `PyTorch` · `YOLOv8 (Ultralytics)` · `OpenCV` · `SpeechRecognition / gTTS` |
-| **Data & Cloud Infra** | `PostgreSQL` · `MongoDB` · `MySQL` · `Docker` · `Docker Compose` · `Gunicorn` · `Render` · `GitHub Actions` |
+| Priority | Domain | Technologies & Libraries |
+| :--- | :--- | :--- |
+| **01** | **AI, ML, Vision & Voice** | `Google Gemini API` · `PyTorch` · `YOLOv8 (Ultralytics)` · `Scikit-learn` · `OpenCV` · `SpeechRecognition / gTTS` · `Pandas / NumPy` |
+| **02** | **Backend & Gateways** | `Python` · `FastAPI` · `Django` · `Django REST Framework` · `Flask` · `Node.js` · `Express` · `JWT / OAuth2` · `Razorpay` |
+| **03** | **Frontend & Motion** | `React 19` · `TypeScript` · `JavaScript` · `Vite` · `Tailwind CSS` · `Material UI (MUI)` · `Framer Motion` · `Recharts` |
+| **04** | **Data & Cloud Infra** | `PostgreSQL` · `MongoDB` · `MySQL` · `Docker` · `Docker Compose` · `Gunicorn` · `Render` · `GitHub Actions` |
 
 <div align="center">
   <img src="./assets/neon-divider.gif" alt="Neon Divider" width="100%" />
@@ -62,10 +56,10 @@
 
 | Project | What It Does | Tech Stack |
 | :--- | :--- | :--- |
-| **[Edu2Job](https://github.com/Rajesh248810/Edu2Job)** (edu2job.online) | AI-powered Job Prediction & Career Analytics System with ML retraining & dashboards | `React 19` · `TypeScript` · `Framer Motion` · `Django REST` · `Scikit-learn` · `Gemini AI` · `PostgreSQL` |
-| **[Assistive Mobility Tool](https://github.com/Rajesh248810/AI-Powered-Assistive-Mobility-Tool-for-the-Visually-Impaired)** | Real-time obstacle detection & voice-guided navigation for visually impaired users | `Python` · `YOLOv8` · `PyTorch` · `OpenCV` · `Streamlit` · `SpeechRecognition` · `gTTS` |
-| **[Customer Support Voice Agent](https://github.com/Rajesh248810/customer-support-voice-agent-)** | Containerized conversational AI voice agent service for automated support | `FastAPI` · `Python` · `HTML/JS` · `Docker Compose` |
-| **[Project Recharge](https://github.com/Rajesh248810/project_reharge)** | Full-stack recharge & WhatsApp gateway automation platform with video renderer | `React 19` · `Tailwind CSS` · `Django REST` · `PostgreSQL` · `Docker` |
+| **[Edu2Job](https://github.com/Rajesh248810/Edu2Job)** (edu2job.online) | AI-powered Job Prediction & Career Analytics System with ML retraining & dashboards | `Scikit-learn` · `Gemini AI` · `Django REST` · `React 19` · `TypeScript` · `Framer Motion` · `PostgreSQL` |
+| **[Assistive Mobility Tool](https://github.com/Rajesh248810/AI-Powered-Assistive-Mobility-Tool-for-the-Visually-Impaired)** | Real-time obstacle detection & voice-guided navigation for visually impaired users | `YOLOv8` · `PyTorch` · `OpenCV` · `Python` · `Streamlit` · `SpeechRecognition` · `gTTS` |
+| **[Customer Support Voice Agent](https://github.com/Rajesh248810/customer-support-voice-agent-)** | Containerized conversational AI voice agent service for automated support | `FastAPI` · `Python` · `Voice AI` · `HTML/JS` · `Docker Compose` |
+| **[Project Recharge](https://github.com/Rajesh248810/project_reharge)** | Full-stack recharge & WhatsApp gateway automation platform with video renderer | `Django REST` · `React 19` · `Tailwind CSS` · `PostgreSQL` · `Docker` |
 | **[Free Payment Gateway](https://github.com/Rajesh248810/free-payment-gateway)** | Lightweight self-hosted payment gateway API and interactive dashboard | `FastAPI` · `Python` · `JavaScript` · `Docker` |
 | **[Leave Tracker](https://github.com/Rajesh248810/Leave-Tracker)** | Full-stack leave management system with analytics charts & drag-and-drop flows | `React` · `Tailwind CSS` · `Recharts` · `Express` · `MongoDB` |
 
