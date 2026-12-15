@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Animated footer wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .foot { font-family: 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; fill: #f8fafc; }
+      @keyframes waveShift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-450px); }
+      }
+      @keyframes waveShift2 {
+        0% { transform: translateX(-450px); }
+        100% { transform: translateX(0px); }
+      }
+      .w1 { animation: waveShift1 9s linear infinite; }
+      .w2 { animation: waveShift2 13s linear infinite; }
+    </style>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="900" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="900" height="110" fill="#0b1120"/>
+    <path class="w2" d="M 0 55 Q 112.5 25 225 55 T 450 55 T 675 55 T 900 55 T 1125 55 T 1350 55 L 1350 110 L 0 110 Z" fill="url(#waveGrad2)"/>
+    <path class="w1" d="M 0 65 Q 112.5 35 225 65 T 450 65 T 675 65 T 900 65 T 1125 65 T 1350 65 L 1350 110 L 0 110 Z" fill="url(#waveGrad1)"/>
+    <text x="450" y="88" text-anchor="middle" class="foot">Thanks for visiting — Let's build something intelligent together!</text>
+  </g>
+</svg>
